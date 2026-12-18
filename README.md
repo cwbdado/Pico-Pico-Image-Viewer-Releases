@@ -6,7 +6,7 @@ Visualizador de imagens portátil para Windows, com navegação por pastas, mini
 
 [**Acessar versões oficiais no GitHub Releases**](https://github.com/cwbdado/Pico-Pico-Image-Viewer-Releases/releases)
 
-O primeiro lançamento público está em preparação. Quando estiver disponível, baixe o arquivo executável indicado na seção **Assets** da versão desejada.
+O primeiro lançamento público está em preparação. Consulte as [notas da versão 4.5.1 e o SHA-256](release-notes/v4.5.1.md). Quando estiver disponível, baixe o executável indicado na seção **Assets** da versão desejada.
 
 > Gratuito para uso pessoal, profissional e comercial. Software proprietário de código fechado.
 
@@ -46,7 +46,7 @@ Pico Pico Image Viewer is a portable Windows image viewer with folder navigation
 
 [**Official releases and downloads**](https://github.com/cwbdado/Pico-Pico-Image-Viewer-Releases/releases)
 
-The first public release is being prepared. Download the executable from the Assets section when it is available. Windows 10 x64; no installation required. Portuguese (Brazil) and English UI.
+The first public release is being prepared. See the [4.5.1 release notes and SHA-256](release-notes/v4.5.1.md). Download the executable from the Assets section when it is available. Windows 10 x64; no installation required. Portuguese (Brazil) and English UI.
 
 Please share official download links rather than rehosting the executable without the author's authorization. See the [license](LICENSE.md). Source code is not distributed here. Published releases will include SHA-256 checksums. Digital signing is not yet available.
 
