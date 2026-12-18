@@ -4,9 +4,11 @@ Visualizador de imagens portátil para Windows, com navegação por pastas, mini
 
 ## Download oficial
 
-[**Acessar versões oficiais no GitHub Releases**](https://github.com/cwbdado/Pico-Pico-Image-Viewer-Releases/releases)
+[**Baixar gratuitamente no itch.io**](https://cwbdado.itch.io/pico-pico-image-viewer)
 
-O primeiro lançamento público está em preparação. Consulte as [notas da versão 4.5.1 e o SHA-256](release-notes/v4.5.1.md). Quando estiver disponível, baixe o executável indicado na seção **Assets** da versão desejada.
+A versão 4.6.1 está disponível em ZIP portátil na página oficial do itch.io, com doações opcionais. Não é necessário pagar para baixar o aplicativo.
+
+[GitHub Releases](https://github.com/cwbdado/Pico-Pico-Image-Viewer-Releases/releases) | [Notas da versão anterior (4.5.1) e SHA-256](release-notes/v4.5.1.md)
 
 > Gratuito para uso pessoal, profissional e comercial. Software proprietário de código fechado.
 
@@ -22,7 +24,7 @@ O primeiro lançamento público está em preparação. Consulte as [notas da ver
 
 ### Requisitos e uso
 
-Windows 10 de 64 bits. Aplicativo portátil, sem instalação. Basta baixar o executável de uma versão oficial e abri-lo. Os editores externos e codecs de imagem dependem dos aplicativos instalados no sistema.
+Windows 10 de 64 bits. Aplicativo portátil, sem instalação. Baixe o ZIP oficial no itch.io, extraia os arquivos e abra o executável. Os editores externos e codecs de imagem dependem dos aplicativos instalados no sistema.
 
 ### Distribuição e segurança
 
@@ -44,9 +46,11 @@ Pico Pico Image Viewer is a portable Windows image viewer with folder navigation
 
 **Free for personal, professional and commercial use. Proprietary, closed-source software.**
 
-[**Official releases and downloads**](https://github.com/cwbdado/Pico-Pico-Image-Viewer-Releases/releases)
+[**Download for free on itch.io**](https://cwbdado.itch.io/pico-pico-image-viewer)
 
-The first public release is being prepared. See the [4.5.1 release notes and SHA-256](release-notes/v4.5.1.md). Download the executable from the Assets section when it is available. Windows 10 x64; no installation required. Portuguese (Brazil) and English UI.
+Version 4.6.1 is available as a portable ZIP on the official itch.io page. Donations are optional; no payment is required to download. Extract the ZIP and open the executable. Windows 10 x64; no installation required. Portuguese (Brazil) and English UI.
+
+[GitHub Releases](https://github.com/cwbdado/Pico-Pico-Image-Viewer-Releases/releases) | [Previous version (4.5.1) release notes and SHA-256](release-notes/v4.5.1.md)
 
 Please share official download links rather than rehosting the executable without the author's authorization. See the [license](LICENSE.md). Source code is not distributed here. Published releases will include SHA-256 checksums. Digital signing is not yet available.
 
